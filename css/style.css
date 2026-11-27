@@ -197,7 +197,7 @@ span {
 .services-container {
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
     flex-wrap: wrap;
     gap: 2rem;
 }
@@ -252,11 +252,24 @@ span {
     box-shadow: 0 0 1rem var(--bg-color);
     overflow: hidden;
     display: flex;
+    color: inherit;
+}
+
+.experience-container .portofolio-box {
+    aspect-ratio: 16 / 9;
+    background: var(--bg-color);
+    border: .1rem solid rgba(255, 255, 255, .15);
 }
 
 .portofolio-box img {
     width: 100%;
     transition: .5s ease;
+}
+
+.portofolio-box img.medigo-cover {
+    aspect-ratio: 16 / 9;
+    background: #fff;
+    object-fit: contain;
 }
 
 .portofolio-box:hover img {
@@ -293,7 +306,8 @@ span {
     margin: .3rem 0 1rem;
 }
 
-.portofolio-layer a {
+.portofolio-layer a,
+.portofolio-layer .portfolio-link-icon {
     display: inline-flex;
     justify-content: center;
     align-items: center;
@@ -303,7 +317,8 @@ span {
     border-radius: 50%;
 }
 
-.portofolio-layer a i {
+.portofolio-layer a i,
+.portofolio-layer .portfolio-link-icon i {
     font-size: 2rem;
     color: var(--second-bg-color);
 }
