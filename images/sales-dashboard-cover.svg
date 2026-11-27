@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1366 768" fill="none">
+  <rect width="1366" height="768" fill="#F1F5F9"/>
+  <rect width="242" height="768" fill="#0F172A"/>
+  <rect x="28" y="28" width="42" height="42" rx="12" fill="#2563EB"/>
+  <path d="M39 54V45L49 37L59 45V54H52V47H46V54H39Z" fill="white"/>
+  <text x="84" y="47" fill="white" font-family="Arial, sans-serif" font-size="17" font-weight="700">SALES</text>
+  <text x="84" y="66" fill="#94A3B8" font-family="Arial, sans-serif" font-size="12">DASHBOARD</text>
+  <rect x="18" y="112" width="206" height="46" rx="10" fill="#1E293B"/>
+  <rect x="36" y="127" width="14" height="14" rx="3" stroke="#93C5FD" stroke-width="2"/>
+  <path d="M39 137L43 133L47 136" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+  <text x="64" y="141" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="600">Dashboard</text>
+  <text x="36" y="198" fill="#64748B" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">MENU</text>
+  <circle cx="43" cy="237" r="7" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M40 237H46M43 234V240" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="64" y="242" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">Transaksi</text>
+  <rect x="36" y="274" width="14" height="14" rx="3" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M39 284L42 280L45 282L48 278" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="287" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">Analisis</text>
+  <rect x="36" y="320" width="14" height="14" rx="3" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M39 324H47M39 328H47" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="64" y="333" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">Data Penjualan</text>
+  <rect x="242" width="1124" height="82" fill="white"/>
+  <text x="286" y="48" fill="#0F172A" font-family="Arial, sans-serif" font-size="21" font-weight="700">Sistem Dashboard Sales</text>
+  <circle cx="1312" cy="41" r="19" fill="#DBEAFE"/>
+  <circle cx="1312" cy="36" r="5" fill="#2563EB"/>
+  <path d="M1303 50C1304 44 1308 42 1312 42C1317 42 1320 45 1321 50" fill="#2563EB"/>
+  <text x="286" y="126" fill="#0F172A" font-family="Arial, sans-serif" font-size="24" font-weight="700">Ringkasan Penjualan</text>
+  <text x="286" y="151" fill="#64748B" font-family="Arial, sans-serif" font-size="14">Pantau transaksi dan performa bisnis</text>
+  <rect x="286" y="178" width="326" height="120" rx="14" fill="white" stroke="#E2E8F0"/>
+  <rect x="308" y="198" width="38" height="38" rx="10" fill="#DBEAFE"/>
+  <path d="M318 208H336M318 215H336M318 222H330" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  <text x="308" y="261" fill="#64748B" font-family="Arial, sans-serif" font-size="14">Total Transaksi</text>
+  <text x="572" y="258" text-anchor="end" fill="#0F172A" font-family="Arial, sans-serif" font-size="24" font-weight="700">—</text>
+  <rect x="630" y="178" width="326" height="120" rx="14" fill="white" stroke="#E2E8F0"/>
+  <rect x="652" y="198" width="38" height="38" rx="10" fill="#DCFCE7"/>
+  <path d="M671 205V229M679 211C679 207 676 205 671 205C666 205 663 207 663 211C663 215 666 217 671 217C676 217 679 219 679 223C679 227 676 229 671 229" stroke="#16A34A" stroke-width="2" stroke-linecap="round"/>
+  <text x="652" y="261" fill="#64748B" font-family="Arial, sans-serif" font-size="14">Pendapatan</text>
+  <text x="916" y="258" text-anchor="end" fill="#0F172A" font-family="Arial, sans-serif" font-size="24" font-weight="700">—</text>
+  <rect x="974" y="178" width="348" height="120" rx="14" fill="white" stroke="#E2E8F0"/>
+  <rect x="996" y="198" width="38" height="38" rx="10" fill="#EDE9FE"/>
+  <path d="M1005 226L1013 218L1019 222L1027 208" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="996" y="261" fill="#64748B" font-family="Arial, sans-serif" font-size="14">Keuntungan</text>
+  <text x="1282" y="258" text-anchor="end" fill="#0F172A" font-family="Arial, sans-serif" font-size="24" font-weight="700">—</text>
+  <rect x="286" y="322" width="682" height="394" rx="14" fill="white" stroke="#E2E8F0"/>
+  <text x="312" y="361" fill="#0F172A" font-family="Arial, sans-serif" font-size="17" font-weight="700">Tren Pendapatan Bulanan</text>
+  <text x="312" y="384" fill="#64748B" font-family="Arial, sans-serif" font-size="12">Ringkasan berdasarkan data transaksi</text>
+  <path d="M328 651H936M328 591H936M328 531H936M328 471H936M328 411H936" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="354" y="550" width="34" height="101" rx="5" fill="#93C5FD"/>
+  <rect x="404" y="515" width="34" height="136" rx="5" fill="#60A5FA"/>
+  <rect x="454" y="534" width="34" height="117" rx="5" fill="#93C5FD"/>
+  <rect x="504" y="478" width="34" height="173" rx="5" fill="#60A5FA"/>
+  <rect x="554" y="495" width="34" height="156" rx="5" fill="#93C5FD"/>
+  <rect x="604" y="451" width="34" height="200" rx="5" fill="#3B82F6"/>
+  <rect x="654" y="470" width="34" height="181" rx="5" fill="#60A5FA"/>
+  <rect x="704" y="430" width="34" height="221" rx="5" fill="#3B82F6"/>
+  <rect x="754" y="448" width="34" height="203" rx="5" fill="#60A5FA"/>
+  <rect x="804" y="413" width="34" height="238" rx="5" fill="#2563EB"/>
+  <rect x="854" y="429" width="34" height="222" rx="5" fill="#3B82F6"/>
+  <rect x="904" y="396" width="24" height="255" rx="5" fill="#2563EB"/>
+  <text x="312" y="681" fill="#64748B" font-family="Arial, sans-serif" font-size="11">Jan</text>
+  <text x="462" y="681" fill="#64748B" font-family="Arial, sans-serif" font-size="11">Mar</text>
+  <text x="612" y="681" fill="#64748B" font-family="Arial, sans-serif" font-size="11">Mei</text>
+  <text x="762" y="681" fill="#64748B" font-family="Arial, sans-serif" font-size="11">Jul</text>
+  <text x="900" y="681" fill="#64748B" font-family="Arial, sans-serif" font-size="11">Sep</text>
+  <rect x="986" y="322" width="336" height="394" rx="14" fill="white" stroke="#E2E8F0"/>
+  <text x="1012" y="361" fill="#0F172A" font-family="Arial, sans-serif" font-size="17" font-weight="700">Kategori Teratas</text>
+  <text x="1012" y="384" fill="#64748B" font-family="Arial, sans-serif" font-size="12">Berdasarkan pendapatan</text>
+  <text x="1012" y="434" fill="#334155" font-family="Arial, sans-serif" font-size="13">Kategori 1</text>
+  <rect x="1012" y="448" width="282" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="1012" y="448" width="220" height="8" rx="4" fill="#2563EB"/>
+  <text x="1012" y="493" fill="#334155" font-family="Arial, sans-serif" font-size="13">Kategori 2</text>
+  <rect x="1012" y="507" width="282" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="1012" y="507" width="174" height="8" rx="4" fill="#7C3AED"/>
+  <text x="1012" y="552" fill="#334155" font-family="Arial, sans-serif" font-size="13">Kategori 3</text>
+  <rect x="1012" y="566" width="282" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="1012" y="566" width="126" height="8" rx="4" fill="#16A34A"/>
+  <text x="1012" y="626" fill="#94A3B8" font-family="Arial, sans-serif" font-size="12">Sales data overview</text>
+</svg>
